@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lazzo Veículos – Caminhões e utilitários</title>
+<meta name="description" content="Lazzo Veículos – caminhões pequenos e utilitários revisados em oficina própria, com garantia. Iveco Daily, VW Delivery e Hyundai HR. Av. Aricanduva, 2590 – Vila Carrão, São Paulo/SP.">
+<meta property="og:title" content="Lazzo Veículos – Caminhões e utilitários">
+<meta property="og:description" content="Caminhões revisados em oficina própria, com garantia. Financiamos e aceitamos troca.">
+<meta property="og:image" content="https://lazzoveiculos.com.br/img/dx01.jpg"><meta property="og:url" content="https://lazzoveiculos.com.br/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: loja de bairro séria e direta, que fala de caminhão de trabalho
+   IDEA: o pátio da loja – piso xadrez, caminhões brancos com faixa vermelha
+   PICTURE: foto grande do caminhão em destaque sobre a faixa xadrez
+   COLOUR and TYPE: branco, tinta quase preta, vermelho da faixa, verde só no WhatsApp; Archivo + Inter
+   LAYOUT: topo fixo com WhatsApp, destaque, filtros, grade de cards, ficha de cada caminhão */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#15171c,#eef0f3);--soft:light-dark(#5b616d,#a9afba);--line:light-dark(#e4e6ea,#2a2d34);--card:light-dark(#ffffff,#1a1c21);--panel:light-dark(#f3f4f6,#1b1d22);--red:#c8102e;--red2:light-dark(#a30d25,#ff5470);--wa:#1fa855}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:10px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.wa{background:var(--wa);color:#fff}.btn.wa:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.btn:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wa svg{width:22px;height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none}
+.logo b{font:800 26px/1 Archivo,sans-serif;letter-spacing:.5px;color:var(--red)}
+.logo span{font:700 15px/1 Archivo,sans-serif;color:var(--ink)}
+.top .btn{min-height:44px;padding:0 14px;font-size:15px}
+@media(max-width:420px){.top .btn .t{display:none}.top .btn{padding:0 12px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#" aria-label="Lazzo Veículos – início"><b>LAZZO</b><span>VEÍCULOS</span></a>
+  <a class="btn wa" id="topwa" href="https://wa.me/5511950503044" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span class="t">(11) 95050-3044</span></a>
+</div></header>
+
+<main id="home">
+<style>
+.hero{position:relative;background:var(--panel);border-bottom:1px solid var(--line);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--red2)}
+.hero p{font-size:17px;color:var(--soft);max-width:52ch;margin:16px 0 22px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.perks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;font-weight:600;font-size:15px}
+.perks li{display:flex;align-items:center;gap:6px}
+.perks li::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--red)}
+.shot{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 24px 50px -24px rgba(0,0,0,.45);background:#ddd}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,12,16,.78);color:#fff;padding:8px 12px;border-radius:8px;font-weight:600;font-size:14px}
+.shot figcaption b{color:#fff;font-family:Archivo,sans-serif;font-size:17px}
+.checker{position:absolute;inset:auto 0 0 0;height:10px;background:repeating-linear-gradient(90deg,#6b2b24 0 10px,#efe7dc 10px 20px)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.shot{order:-1}}
+</style>
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>Caminhões pequenos <em>revisados</em>, prontos para trabalhar</h1>
+    <p>Iveco Daily, VW Delivery e Hyundai HR. Todos revisados na nossa oficina própria, com garantia. Financiamos e avaliamos sua troca.</p>
+    <div class="ctas">
+      <a class="btn wa" href="https://wa.me/5511950503044" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn ghost" href="#estoque" onclick="document.getElementById('estoque').scrollIntoView({behavior:'smooth'});return false">Ver estoque</a>
+    </div>
+    <ul class="perks"><li>Oficina própria</li><li>Garantia</li><li>Financiamento</li><li>Aceitamos troca</li></ul>
+  </div>
+  <figure class="shot" style="margin:0"><img src="img/dx01.jpg" alt="VW Delivery Express 2023 baú refrigerado no pátio da Lazzo Veículos" fetchpriority="high"><figcaption>Destaque: <b>VW Delivery Express 2023 Refrigerado</b></figcaption></figure>
+</div><div class="checker"></div></section>
+
+<style>
+.inv h2{font-size:clamp(28px,3.4vw,40px)}
+.invhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}
+.invhead p{margin:6px 0 0;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(0,0,0,.4)}
+.ph{position:relative;aspect-ratio:4/3;background:var(--panel);overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph .tag{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font:700 13px Inter,sans-serif;padding:4px 9px;border-radius:6px}
+.noimg{display:grid;place-items:center;color:var(--soft);font-size:14px;text-align:center;padding:16px}
+.noimg svg{width:72px;opacity:.5;display:block;margin:0 auto 6px}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{font-size:19px;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--soft);font-size:14px}
+.meta span{white-space:nowrap}
+.price{margin-top:auto;padding-top:8px;font:800 24px/1 Archivo,sans-serif;white-space:nowrap}
+.price small{font:500 13px Inter,sans-serif;color:var(--soft);text-decoration:line-through;margin-left:6px}
+.empty{padding:30px;text-align:center;color:var(--soft);border:1px dashed var(--line);border-radius:12px}
+</style>
+<section class="inv band" id="estoque"><div class="wrap">
+  <div class="invhead"><div><h2>Estoque disponível</h2><p id="count"></p></div></div>
+  <div class="chips" role="group" aria-label="Filtrar caminhões" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.why{background:var(--panel);border-block:1px solid var(--line)}
+.why .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.why h3{font-size:19px;margin-bottom:6px}
+.why p{margin:0;color:var(--soft);font-size:15px}
+.why .n{font:800 15px Archivo,sans-serif;color:var(--red2);margin-bottom:6px}
+@media(max-width:820px){.why .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="why band"><div class="wrap">
+  <div><div class="n">Oficina própria</div><h3>Revisado antes de sair</h3><p>Cada caminhão passa pela nossa oficina antes de ir para o pátio.</p></div>
+  <div><div class="n">Garantia</div><h3>Compra tranquila</h3><p>Você leva o caminhão revisado e com garantia da loja.</p></div>
+  <div><div class="n">Financiamento</div><h3>Parcelas que cabem</h3><p>Fazemos a simulação para você pelo WhatsApp.</p></div>
+  <div><div class="n">Troca</div><h3>Seu veículo vale</h3><p>Mande fotos e km do seu veículo que a gente avalia.</p></div>
+</div></section>
+
+<style>
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.visit h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
+.visit dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.visit dt{font-weight:600;color:var(--soft)}.visit dd{margin:0;font-weight:600}
+.visit .ctas{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.mapbox{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--panel)}
+.mapbox img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:820px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="visit band" id="loja"><div class="wrap">
+  <div>
+    <h2>Venha conhecer a loja</h2>
+    <dl>
+      <dt>Endereço</dt><dd>Av. Aricanduva, 2590 – Vila Carrão, São Paulo/SP</dd>
+      <dt>Horário</dt><dd>Segunda a sexta, das 9h às 18h. Também abrimos aos sábados.</dd>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/5511950503044" target="_blank" rel="noopener">(11) 95050-3044</a></dd>
+    </dl>
+    <div class="ctas">
+      <a class="btn wa" href="https://wa.me/5511950503044" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Av.+Aricanduva,+2590+Vila+Carr%C3%A3o+S%C3%A3o+Paulo" target="_blank" rel="noopener">Abrir no mapa</a>
+    </div>
+  </div>
+  <div class="mapbox"><img src="img/dx03.jpg" alt="Caminhão no pátio da Lazzo Veículos" loading="lazy"></div>
+</div></section>
+</main>
+
+<style>
+.det{display:none}
+body.show-det main{display:none}body.show-det .det{display:block}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;text-decoration:none;color:var(--soft);margin-bottom:10px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.gal{position:relative}.sw{position:relative}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;background:var(--panel);scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 100%;margin:0;scroll-snap-align:center;aspect-ratio:4/3;position:relative;overflow:hidden}
+.strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(10,12,16,.65);color:#fff;font-size:22px;cursor:pointer}
+.nav.p{left:10px}.nav.n{right:10px}
+.counter{position:absolute;right:12px;bottom:12px;background:rgba(10,12,16,.7);color:#fff;font-size:13px;font-weight:600;padding:4px 9px;border-radius:6px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+.thumbs button{flex:0 0 84px;height:63px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;background:var(--panel)}
+.thumbs button[aria-current=true]{border-color:var(--red)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.info h1{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+.info .meta{margin:10px 0 4px;font-size:15px}
+.info .price{font-size:clamp(30px,4vw,40px);padding:10px 0 14px}
+.info .btn{width:100%}
+.info .sub{font-size:14px;color:var(--soft);margin:10px 0 0}
+.specs{width:100%;border-collapse:collapse;margin-top:22px;font-size:15px}
+.specs th,.specs td{text-align:start;padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.specs th{color:var(--soft);font-weight:500;width:42%;padding-inline-end:12px}
+.specs td{font-weight:600}
+.feat{margin:26px 0 0}
+.feat h2{font-size:22px;margin-bottom:10px}
+.feat ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
+.feat li{display:flex;gap:8px;align-items:flex-start}
+.feat li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:var(--red)}
+@media(max-width:860px){.dgrid{grid-template-columns:minmax(0,1fr)}.feat ul{grid-template-columns:minmax(0,1fr)}}
+.sticky-wa{display:none}
+@media(max-width:860px){.sticky-wa{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}body.show-det{padding-bottom:76px}}
+</style>
+<section class="det band" id="det" aria-live="polite"><div class="wrap" id="detin"></div></section>
+<a class="btn wa sticky-wa" id="stickywa" href="https://wa.me/5511950503044" target="_blank" rel="noopener">Tenho interesse – chamar no WhatsApp</a>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<footer class="band"><div class="wrap">
+  <span><b style="color:var(--ink)">Lazzo Veículos</b> · Av. Aricanduva, 2590 – Vila Carrão, São Paulo/SP</span>
+  <span>WhatsApp (11) 95050-3044 · <a href="https://www.instagram.com/lazzoveiculos" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@lazzoveiculos" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/channel/UCm6-hLdpcmcZ3iAIyDKci1w" target="_blank" rel="noopener">YouTube</a></span>
+</div></footer>
+
+<script>
+{
+const WA='5511950503044';
+const ml=ids=>ids.split(',').map(i=>'https://http2.mlstatic.com/D_NQ_NP_2X_'+i+'-F.webp');
+const loc=(p,n,first)=>{const a=[];for(let i=1;i<=n;i++)a.push('img/'+p+String(i).padStart(2,'0')+'.jpg');if(first){a.splice(a.indexOf('img/'+p+first+'.jpg'),1);a.unshift('img/'+p+first+'.jpg')}return a};
+const T=[
+{id:'delivery-express-2023-refrigerado',marca:'VW',tipo:'Baú refrigerado',nome:'VW Delivery Express 2023 Baú Refrigerado',ano:2023,km:'139.452',preco:'280.000',tag:'Destaque',
+ fotos:loc('dx',20),
+ ficha:[['Marca / modelo','Volkswagen Delivery Express'],['Ano','2023'],['Quilometragem','139.452 km'],['Motor','FPT (o mesmo da Iveco Daily)'],['Câmbio','Manual'],['Capacidade de carga','2.500 kg'],['Baú','Refrigerado 4,20 x 2,20 x 2,30 m'],['Documento','Caminhonete'],['Cor','Branco']],
+ itens:['Baú refrigerado para até −10 °C','Espaço para 6 paletes','Assoalho canaletado','Ar-condicionado','Vidros e travas elétricas','4 pneus Firestone','Único dono','Revisado na oficina própria, com garantia']},
+{id:'daily-35s14-2012-cabine-dupla',marca:'Iveco',tipo:'Carroceria',nome:'Iveco Daily 35S14 2012 Cabine Dupla',ano:2012,km:'550.000',preco:'150.900',
+ fotos:loc('cd',16,'02'),
+ ficha:[['Marca / modelo','Iveco Daily 35S14 Cabine Dupla'],['Ano','2012 (última Euro 3)'],['Quilometragem','550.000 km'],['Motor','FPT 3.0 – 146 cv'],['Câmbio','Manual'],['Capacidade de carga','2.500 kg'],['Carroceria','Madeira 3,60 x 2,20 m'],['Documento','Caminhonete'],['Cor','Branco']],
+ itens:['Cabine dupla – 7 lugares','Direção hidráulica','Pneus aro 16','Único dono desde 0 km','Ideal para obra e equipe de serviço','Revisada na oficina própria, com garantia']},
+{id:'daily-35-150-2021-sider',marca:'Iveco',tipo:'Sider',nome:'Iveco Daily 35-150 2021 Sider 4,20',ano:2021,km:'110.000',preco:'229.900',
+ fotos:ml('877804-MLB121334633946_122026,988910-MLB121335020916_122026,903441-MLB121335020914_122026,681136-MLB121333181282_122026,970440-MLB121333533092_122026,861165-MLB123142697761_122026,808070-MLB123142994645_122026,880689-MLB121335020936_122026,816713-MLB121334275378_122026,881485-MLB123142994649_122026,775135-MLB121334275582_122026,638521-MLB123143113769_122026,907681-MLB123143616407_122026'),
+ ficha:[['Marca / modelo','Iveco Daily 35-150'],['Ano','2021'],['Quilometragem','110.000 km'],['Motor','FPT'],['Câmbio','Manual'],['Capacidade de carga','2.500 kg'],['Carroceria','Sider 4,20 chapeado'],['Documento','Caminhonete (CNH B)'],['Cor','Branco']],
+ itens:['Rodas 17,5 de alumínio na traseira','Ar-condicionado','Vidros elétricos','Piloto automático','Computador de bordo','Airbag e freios ABS','IPVA pago']},
+{id:'delivery-express-2021-bau',marca:'VW',tipo:'Baú',nome:'VW Delivery Express 2021 Baú 4,50',ano:2021,km:'252.000',preco:'220.000',de:'235.000',tag:'Promoção de Natal',
+ fotos:ml('695834-MLB118694154254_102026,759076-MLB120370389689_102026,904243-MLB118694243244_102026,640235-MLB118694154246_102026,991405-MLB120370359837_102026,673841-MLB120370389687_102026,836072-MLB118693269868_102026,952430-MLB120370804345_102026,843132-MLB118693740942_102026,670184-MLB120371009661_102026,932370-MLB118694154252_102026,951198-MLB120370359841_102026,714778-MLB118693210930_102026,764974-MLB120370419445_102026,860400-MLB118693888984_102026,948589-MLB120369980409_102026'),
+ ficha:[['Marca / modelo','Volkswagen Delivery Express Trend'],['Ano','2021'],['Quilometragem','252.000 km'],['Motor','Cummins'],['Câmbio','Manual'],['Capacidade de carga','2.000 kg'],['Baú','4,50 x 2,50 m, piso chapeado'],['Documento','Caminhonete'],['Cor','Branco']],
+ itens:['Ar-condicionado','2 pneus Pirelli novos na dianteira','2 pneus Goodyear novos na traseira','Discos e pastilhas trocados','Óleo de motor, câmbio e diferencial trocados','Caminhão de fino trato']},
+{id:'daily-35s14-2018-sider',marca:'Iveco',tipo:'Sider',nome:'Iveco Daily 35S14 2018 Sider',ano:2018,km:'195.087',preco:'195.000',
+ fotos:ml('733583-MLB121091641376_122026,890677-MLB122889876205_122026,884155-MLB121091964894_122026,750919-MLB121090901574_122026,675717-MLB121092707772_122026,743799-MLB121092589330_122026,825057-MLB121092589332_122026,893818-MLB122889698301_122026,604503-MLB121091288254_122026,868319-MLB122890348969_122026,995356-MLB121091227840_122026'),
+ ficha:[['Marca / modelo','Iveco Daily 35S14'],['Ano','2018'],['Quilometragem','195.087 km'],['Motor','FPT'],['Câmbio','Manual'],['Capacidade de carga','2.500 kg'],['Carroceria','Sider'],['Documento','Caminhonete'],['Cor','Branco']],
+ itens:['Rodas 17,5 na traseira','Caminhonete no documento','Revisada na oficina própria, com garantia']},
+{id:'daily-35s14-2010-bau',marca:'Iveco',tipo:'Baú',nome:'Iveco Daily 35S14 2010 Baú 3,90',ano:2010,km:'430.000',preco:'150.000',
+ fotos:ml('680481-MLB123057746461_122026,994651-MLB121249268194_122026,989798-MLB123056110495_122026,946992-MLB123055754353_122026,893728-MLB123055191055_122026,811293-MLB123055191073_122026,903217-MLB123055369935_122026,761359-MLB123056139625_122026,679430-MLB121249268214_122026,685066-MLB121249268216_122026,957523-MLB121249387320_122026,690029-MLB123055340581_122026,846522-MLB123055370063_122026,961416-MLB123055370061_122026,822113-MLB123055340579_122026,648265-MLB121249088968_122026,920511-MLB123055576963_122026,888476-MLB123056406185_122026,766045-MLB123055370073_122026'),
+ ficha:[['Marca / modelo','Iveco Daily 35S14'],['Ano','2010 (Euro 3, câmbio embaixo)'],['Quilometragem','430.000 km'],['Motor','FPT'],['Câmbio','Manual'],['Capacidade de carga','2.500 kg'],['Baú','3,90 x 2,20 x 2,30 m'],['Documento','Caminhonete'],['Cor','Branco']],
+ itens:['Direção hidráulica','Caminhonete no documento','Revisada na oficina própria, com garantia']},
+{id:'hyundai-hr-2012-bau',marca:'Hyundai',tipo:'Baú',nome:'Hyundai HR 2.5 Diesel 2012 Baú 3,20',ano:2012,km:'242.592',preco:'89.990',
+ fotos:ml('679839-MLB123058611411_122026,832154-MLB121252835748_122026,642476-MLB123058373439_122026,638792-MLB121254170866_122026,779311-MLB121254170862_122026,741749-MLB123060507777_122026,783089-MLB121253044588_122026,988953-MLB123060805285_122026,995076-MLB121252835758_122026,853409-MLB121254494800_122026,800750-MLB121253549952_122026,906696-MLB121252835762_122026,825506-MLB121254170882_122026,689737-MLB123060805293_122026,751772-MLB121253549954_122026,623879-MLB121251824690_122026'),
+ ficha:[['Marca / modelo','Hyundai HR 2.5 TCI Diesel'],['Ano','2012'],['Quilometragem','242.592 km'],['Motor','Hyundai 2.5 TCI'],['Câmbio','Manual'],['Capacidade de carga','1.800 kg'],['Baú','3,20 x 1,80 x 1,90 m, assoalho de madeira'],['Documento','Caminhonete (CNH B)'],['Cor','Branco']],
+ itens:['Direção hidráulica','4 pneus bons + estepe','IPVA pago','Veículo quitado']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent('Olá! Vi no site da Lazzo Veículos e tenho interesse no '+t.nome+' (R$ '+t.preco+').');
+const truckSvg='<svg viewBox="0 0 64 40" fill="currentColor" aria-hidden="true"><path d="M2 6h34v24H2zM38 14h12l8 9v7H38z"/><circle cx="14" cy="33" r="5"/><circle cx="48" cy="33" r="5"/></svg>';
+window.__noimg=img=>{const p=img.parentElement;p.classList.add('noimg');img.remove();if(!p.querySelector('.ni'))p.insertAdjacentHTML('beforeend','<div class="ni">'+truckSvg+'Foto indisponível</div>')};
+const img=(src,alt,lazy)=>'<img src="'+esc(src)+'" alt="'+esc(alt)+'"'+(lazy?' loading="lazy"':'')+' onerror="__noimg(this)">';
+
+const filters=[['Todos',()=>true],['Iveco',t=>t.marca==='Iveco'],['VW Delivery',t=>t.marca==='VW'],['Hyundai',t=>t.marca==='Hyundai'],['Baú',t=>t.tipo.startsWith('Baú')],['Sider',t=>t.tipo==='Sider'],['Carroceria',t=>t.tipo==='Carroceria']];
+let cur=0;try{cur=+sessionStorage.getItem('lz-f')||0}catch(e){}
+const chips=document.getElementById('chips'),grid=document.getElementById('grid'),count=document.getElementById('count');
+function renderChips(){chips.innerHTML=filters.map((f,i)=>'<button class="chip" type="button" data-i="'+i+'" aria-pressed="'+(i===cur)+'">'+esc(f[0])+'</button>').join('')}
+function renderGrid(){const list=T.filter(filters[cur][1]);
+ count.textContent=list.length+(list.length===1?' caminhão':' caminhões')+' no pátio agora';
+ grid.innerHTML=list.length?list.map(t=>'<a class="card" href="#'+t.id+'"><div class="ph">'+img(t.fotos[0],t.nome,true)+(t.tag?'<span class="tag">'+esc(t.tag)+'</span>':'')+'</div><div class="cb"><h3>'+esc(t.nome)+'</h3><div class="meta"><span>'+t.ano+'</span><span>'+esc(t.km)+' km</span><span>'+esc(t.tipo)+'</span></div><div class="price">R$ '+esc(t.preco)+(t.de?'<small>R$ '+esc(t.de)+'</small>':'')+'</div></div></a>').join(''):'<div class="empty">Nenhum caminhão nesse filtro agora. Chame no WhatsApp que a gente te avisa quando chegar.</div>'}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;try{sessionStorage.setItem('lz-f',cur)}catch(e){}renderChips();renderGrid()});
+renderChips();renderGrid();
+
+const detin=document.getElementById('detin'),sticky=document.getElementById('stickywa');
+function showDet(t){
+ const n=t.fotos.length;
+ detin.innerHTML='<a class="back" href="#">← Voltar ao estoque</a><div class="dgrid"><div class="gal"><div class="sw"><div class="strip" id="strip">'+t.fotos.map((f,i)=>'<figure>'+img(f,t.nome+' – foto '+(i+1),i>0)+'</figure>').join('')+'</div>'+(n>1?'<button class="nav p" type="button" aria-label="Foto anterior">‹</button><button class="nav n" type="button" aria-label="Próxima foto">›</button>':'')+'<span class="counter" id="cnt">1 / '+n+'</span></div><div class="thumbs" id="thumbs">'+t.fotos.map((f,i)=>'<button type="button" data-i="'+i+'" aria-label="Ver foto '+(i+1)+'"'+(i===0?' aria-current="true"':'')+'>'+img(f,'',true)+'</button>').join('')+'</div></div>'
+ +'<div class="info"><h1>'+esc(t.nome)+'</h1><div class="meta"><span>'+t.ano+'</span><span>'+esc(t.km)+' km</span><span>'+esc(t.tipo)+'</span></div><div class="price">R$ '+esc(t.preco)+(t.de?'<small>R$ '+esc(t.de)+'</small>':'')+'</div><a class="btn wa" href="'+waLink(t)+'" target="_blank" rel="noopener">Tenho interesse – chamar no WhatsApp</a><p class="sub">Financiamos e avaliamos sua troca. Revisado na oficina própria, com garantia.</p>'
+ +'<table class="specs"><tbody>'+t.ficha.map(r=>'<tr><th scope="row">'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>').join('')+'</tbody></table></div></div>'
+ +'<div class="feat"><h2>Destaques</h2><ul>'+t.itens.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul></div>';
+ sticky.href=waLink(t);
+ document.title=t.nome+' – Lazzo Veículos';
+ const strip=document.getElementById('strip'),cnt=document.getElementById('cnt'),th=document.getElementById('thumbs');
+ const go=i=>{i=Math.max(0,Math.min(n-1,i));strip.scrollTo({left:i*strip.clientWidth,behavior:'smooth'})};
+ const at=()=>Math.round(strip.scrollLeft/Math.max(1,strip.clientWidth));
+ strip.addEventListener('scroll',()=>{const i=at();cnt.textContent=(i+1)+' / '+n;th.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-current',j===i))},{passive:true});
+ detin.querySelector('.nav.p')?.addEventListener('click',()=>go(at()-1));
+ detin.querySelector('.nav.n')?.addEventListener('click',()=>go(at()+1));
+ th.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
+ detin.onkeydown=e=>{if(e.key==='ArrowLeft')go(at()-1);if(e.key==='ArrowRight')go(at()+1)};
+}
+function route(){const h=location.hash.slice(1);const t=T.find(x=>x.id===h);
+ if(t){showDet(t);document.body.classList.add('show-det');window.scrollTo(0,0)}
+ else{document.body.classList.remove('show-det');document.title='Lazzo Veículos – Caminhões e utilitários';if(h==='estoque'||h==='loja')document.getElementById(h).scrollIntoView()}}
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
