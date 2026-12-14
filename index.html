@@ -19,9 +19,9 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#15171c,#eef0f3);--soft:light-dark(#5b616d,#a9afba);--line:light-dark(#e4e6ea,#2a2d34);--card:light-dark(#ffffff,#1a1c21);--panel:light-dark(#f3f4f6,#1b1d22);--red:#c8102e;--red2:light-dark(#a30d25,#ff5470);--wa:#1fa855}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;background-color:#3a1c17;background-image:linear-gradient(rgba(20,10,8,.18),rgba(20,10,8,.18)),conic-gradient(#6b2b24 25%,#ece4d8 0 50%,#6b2b24 0 75%,#ece4d8 0);background-size:auto,clamp(88px,12vw,140px) clamp(88px,12vw,140px);background-attachment:fixed}
-.band>.wrap{background:color-mix(in srgb,var(--bg) 95%,transparent);border-radius:20px;padding:clamp(18px,3.2vw,40px);box-shadow:0 24px 60px -28px rgba(0,0,0,.6)}
+html{scroll-padding-top:88px}
+body{margin:0;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;background-color:#efe9e1;background-image:linear-gradient(light-dark(rgba(247,244,239,.84),rgba(16,17,20,.88)),light-dark(rgba(247,244,239,.84),rgba(16,17,20,.88))),conic-gradient(#7a3b31 25%,#ebe3d6 0 50%,#7a3b31 0 75%,#ebe3d6 0);background-size:auto,clamp(180px,24vw,300px) clamp(180px,24vw,300px);background-attachment:fixed}
+.band>.wrap{background:color-mix(in srgb,var(--bg) 95%,transparent);border-radius:20px;padding:clamp(18px,3.2vw,40px);box-shadow:0 18px 50px -30px rgba(0,0,0,.35);border:1px solid var(--line)}
 h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
 a{color:inherit}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
@@ -42,11 +42,12 @@ a{color:inherit}
 .logo{display:flex;align-items:baseline;gap:8px;text-decoration:none}
 .logo b{font:800 26px/1 Archivo,sans-serif;letter-spacing:.5px;color:var(--red)}
 .logo span{font:700 15px/1 Archivo,sans-serif;color:var(--ink)}
+.logo img{display:block;height:56px;width:auto;border-radius:10px}
 .top .btn{min-height:44px;padding:0 14px;font-size:15px}
 @media(max-width:420px){.top .btn .t{display:none}.top .btn{padding:0 12px}}
 </style>
 <header class="top"><div class="wrap">
-  <a class="logo" href="#" aria-label="Lazzo Veículos – início"><b>LAZZO</b><span>VEÍCULOS</span></a>
+  <a class="logo" href="#" aria-label="Lazzo Veículos – voltar ao início"><img src="img/logo.jpg" alt="Lazzo Veículos" width="80" height="56"></a>
   <a class="btn wa" id="topwa" href="https://wa.me/5511950503044" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span class="t">(11) 95050-3044</span></a>
 </div></header>
 
@@ -192,6 +193,16 @@ body.show-det main{display:none}body.show-det .det{display:block}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .btn.vbtn{width:100%;margin-top:10px;background:var(--ink);color:var(--bg)}
 .ph .play{position:absolute;right:10px;bottom:10px;background:rgba(10,12,16,.8);color:#fff;font:700 13px Inter,sans-serif;padding:5px 10px;border-radius:999px}
+.strip img{cursor:zoom-in}
+.fs{position:absolute;left:12px;bottom:12px;border:0;cursor:pointer;background:rgba(10,12,16,.7);color:#fff;font:600 13px Inter,sans-serif;padding:6px 10px;border-radius:6px}
+.lb{position:fixed;inset:0;z-index:100;background:#000}.lb[hidden]{display:none}
+.lbs{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}.lbs::-webkit-scrollbar{display:none}
+.lbs figure{flex:0 0 100%;height:100%;margin:0;scroll-snap-align:center;display:flex;align-items:center;justify-content:center}
+.lbs img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.lbx{position:absolute;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.lb .counter{right:auto;left:50%;transform:translateX(-50%);bottom:16px}
+@media(hover:none){.lb .nav{display:none}}
+.desc{margin:26px 0 0;max-width:75ch}.desc h2{font-size:22px;margin-bottom:10px}.desc p{margin:0 0 8px}
 .sticky-wa{display:none}
 @media(max-width:860px){.sticky-wa{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}body.show-det{padding-bottom:76px}}
 </style>
@@ -238,6 +249,8 @@ const T=[
  ficha:[['Marca / modelo','Iveco Daily 35S14'],['Ano','2010 (Euro 3, câmbio embaixo)'],['Quilometragem','430.000 km'],['Motor','FPT'],['Câmbio','Manual'],['Capacidade de carga','2.500 kg'],['Baú','3,90 x 2,20 x 2,30 m'],['Documento','Caminhonete'],['Cor','Branco']],
  itens:['Direção hidráulica','Caminhonete no documento','Revisada, com garantia'],rev:'Revisada, com garantia.'}
 ];
+// Descrição de cada caminhão (texto dos classificados). Para editar, mude as frases abaixo.
+const DESC={"delivery-express-2023-refrigerado": ["VW Delivery Express 2023 refrigerado: caminhão muito novo, de único dono, com 139.000 km rodados.", "Motor FPT 3.0, o mesmo da Iveco Daily, câmbio manual e ar-condicionado.", "Baú refrigerado de 4,20 m com assoalho canaletado, refrigera até −10 °C e cabe 6 paletes.", "4 pneus Firestone.", "Caminhão de fino trato, revisado na nossa oficina própria e com garantia. Pronto para trabalhar."], "daily-35s14-2012-cabine-dupla": ["Iveco Daily 35S14 2012 cabine dupla, a última Euro 3, com 7 lugares.", "Motor FPT 3.0 de 146 cv, câmbio manual e direção hidráulica.", "Carroceria de madeira de 3,60 x 2,20 m, ideal para obra e equipe de serviço.", "Único dono desde 0 km. Revisada na nossa oficina própria, com garantia."], "daily-35-150-2021-sider": ["Iveco Daily 35-150 2021 com sider 4,20 chapeado e 110.000 km.", "Completa: ar-condicionado, vidros elétricos, piloto automático, computador de bordo, airbag e freios ABS.", "Rodas 17,5 de alumínio na traseira.", "IPVA pago. Pronta para trabalhar."], "delivery-express-2021-bau": ["VW Delivery Express Trend 2021 com baú de 4,50 x 2,50 m e piso chapeado.", "Pneus novos: 2 Pirelli na dianteira e 2 Goodyear na traseira.", "Discos e pastilhas trocados; óleo de motor, câmbio e diferencial trocados.", "Ar-condicionado. Caminhão de fino trato, revisado na nossa oficina própria, com garantia. Pronto para trabalhar."], "daily-35s14-2018-sider": ["Iveco Daily 35S14 2018 com sider de 4,20 x 2,20 x 2,40 m e assoalho chapeado.", "Cabem 6 paletes PBR: 2 lado a lado, em 3 fileiras.", "Rodas 17,5 na traseira e 195.000 km.", "Revisada, com garantia. Pronta para trabalhar."], "daily-35s14-2010-bau": ["Iveco Daily 35S14 2010, Euro 3 com câmbio embaixo.", "Baú de 3,90 x 2,20 x 2,30 m.", "Motor FPT, direção hidráulica e cor branca.", "Revisada, com garantia."]};
 const CAM=['Dirige com CNH categoria B, a mesma do carro','Livre da restrição de caminhões no centro expandido de São Paulo (ZMRC) e em outras cidades','Não precisa parar na balança','Dispensa tacógrafo','Mais liberdade na jornada, sem as regras de descanso de caminhão pesado'];
 const isCam=t=>t.ficha.some(r=>r[0]==='Documento'&&/caminhonete/i.test(r[1]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -256,14 +269,29 @@ function renderGrid(){const list=T.filter(filters[cur][1]);
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;try{sessionStorage.setItem('lz-f',cur)}catch(e){}renderChips();renderGrid()});
 renderChips();renderGrid();
 
+const lb=document.createElement('div');lb.className='lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Fotos em tela cheia');
+lb.innerHTML='<div class="lbs"></div><button class="lbx" type="button" aria-label="Fechar">×</button><button class="nav p" type="button" aria-label="Foto anterior">‹</button><button class="nav n" type="button" aria-label="Próxima foto">›</button><span class="counter"></span>';
+document.body.appendChild(lb);
+const lbs=lb.querySelector('.lbs'),lbc=lb.querySelector('.counter');let lbn=0,lbPushed=false;
+const lbAt=()=>Math.round(lbs.scrollLeft/Math.max(1,lbs.clientWidth));
+const lbGo=(i,b)=>{i=Math.max(0,Math.min(lbn-1,i));lbs.scrollTo({left:i*lbs.clientWidth,behavior:b||'smooth'})};
+lbs.addEventListener('scroll',()=>{lbc.textContent=(lbAt()+1)+' / '+lbn},{passive:true});
+function openLB(t,i){lbn=t.fotos.length;lbs.innerHTML=t.fotos.map((f,j)=>'<figure>'+img(f,t.nome+' – foto '+(j+1),Math.abs(j-i)>1)+'</figure>').join('');lb.hidden=false;document.documentElement.style.overflow='hidden';lbGo(i,'instant');lbc.textContent=(i+1)+' / '+lbn;try{history.pushState({lb:1},'');lbPushed=true}catch(e){}lb.querySelector('.lbx').focus()}
+function shutLB(){if(lb.hidden)return;const i=lbAt();lb.hidden=true;document.documentElement.style.overflow='';const s=document.getElementById('strip');if(s)s.scrollTo({left:i*s.clientWidth})}
+function closeLB(){if(lbPushed){lbPushed=false;history.back()}else shutLB()}
+window.addEventListener('popstate',()=>{lbPushed=false;shutLB()});
+lb.querySelector('.lbx').onclick=closeLB;
+lb.querySelector('.nav.p').onclick=()=>lbGo(lbAt()-1);
+lb.querySelector('.nav.n').onclick=()=>lbGo(lbAt()+1);
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')closeLB();if(e.key==='ArrowLeft')lbGo(lbAt()-1);if(e.key==='ArrowRight')lbGo(lbAt()+1)});
 const detin=document.getElementById('detin'),sticky=document.getElementById('stickywa');
 function showDet(t){
  const n=t.fotos.length;
- detin.innerHTML='<a class="back" href="#">← Voltar ao estoque</a><div class="dgrid"><div class="gal"><div class="sw"><div class="strip" id="strip">'+t.fotos.map((f,i)=>'<figure>'+img(f,t.nome+' – foto '+(i+1),i>0)+'</figure>').join('')+'</div>'+(n>1?'<button class="nav p" type="button" aria-label="Foto anterior">‹</button><button class="nav n" type="button" aria-label="Próxima foto">›</button>':'')+'<span class="counter" id="cnt">1 / '+n+'</span></div><div class="thumbs" id="thumbs">'+t.fotos.map((f,i)=>'<button type="button" data-i="'+i+'" aria-label="Ver foto '+(i+1)+'"'+(i===0?' aria-current="true"':'')+'>'+img(f,'',true)+'</button>').join('')+'</div></div>'
+ detin.innerHTML='<a class="back" href="#">← Voltar ao estoque</a><div class="dgrid"><div class="gal"><div class="sw"><div class="strip" id="strip">'+t.fotos.map((f,i)=>'<figure>'+img(f,t.nome+' – foto '+(i+1),i>0)+'</figure>').join('')+'</div>'+(n>1?'<button class="nav p" type="button" aria-label="Foto anterior">‹</button><button class="nav n" type="button" aria-label="Próxima foto">›</button>':'')+'<span class="counter" id="cnt">1 / '+n+'</span><button class="fs" type="button">⤢ Tela cheia</button></div><div class="thumbs" id="thumbs">'+t.fotos.map((f,i)=>'<button type="button" data-i="'+i+'" aria-label="Ver foto '+(i+1)+'"'+(i===0?' aria-current="true"':'')+'>'+img(f,'',true)+'</button>').join('')+'</div></div>'
  +'<div class="info"><h1>'+esc(t.nome)+'</h1><div class="meta"><span>'+t.ano+'</span><span>'+esc(t.km)+' km</span><span>'+esc(t.tipo)+'</span></div><div class="price">'+(t.neg?'EM NEGOCIAÇÃO':'R$ '+esc(t.preco)+(t.de?'<small>R$ '+esc(t.de)+'</small>':''))+'</div><a class="btn wa" href="'+waLink(t)+'" target="_blank" rel="noopener">Tenho interesse – chamar no WhatsApp</a>'+(t.yt?'<a class="btn vbtn" href="#vid" onclick="document.getElementById(\'vid\').scrollIntoView({behavior:\'smooth\'});return false">▶ Assistir ao vídeo</a>':'')+'<p class="sub">Financiamos e avaliamos sua troca.'+(t.rev?' '+t.rev:(t.semRev?'':' Revisado na oficina própria, com garantia.'))+'</p>'
  +'<table class="specs"><tbody>'+t.ficha.map(r=>'<tr><th scope="row">'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>').join('')+'</tbody></table></div></div>'
  +(t.yt?'<div class="vid" id="vid"><h2>Vídeo do caminhão</h2><p>Veja o caminhão por fora, por dentro e funcionando.</p><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/'+esc(t.yt)+'?rel=0&playsinline=1&vq=hd1080" title="Vídeo – '+esc(t.nome)+'" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div>':'')
- +'<div class="feat"><h2>Destaques</h2><ul>'+t.itens.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul></div>'
+ +'<div class="feat"><h2>Destaques</h2><ul>'+t.itens.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul></div>'+(DESC[t.id]?'<div class="desc"><h2>Descrição</h2>'+DESC[t.id].map(p=>'<p>'+esc(p)+'</p>').join('')+'</div>':'')
  +(isCam(t)?'<div class="feat"><h2>Caminhonete no documento: veja as vantagens</h2><ul>'+CAM.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul><p class="sub">Resumindo: trabalha como caminhão e roda com a facilidade de um carro.</p></div>':'');
  sticky.href=waLink(t);
  document.title=t.nome+' – Lazzo Veículos';
@@ -274,6 +302,8 @@ function showDet(t){
  detin.querySelector('.nav.p')?.addEventListener('click',()=>go(at()-1));
  detin.querySelector('.nav.n')?.addEventListener('click',()=>go(at()+1));
  th.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
+strip.addEventListener('click',e=>{if(e.target.closest('figure'))openLB(t,at())});
+detin.querySelector('.fs').onclick=()=>openLB(t,at());
  detin.onkeydown=e=>{if(e.key==='ArrowLeft')go(at()-1);if(e.key==='ArrowRight')go(at()+1)};
 }
 function route(){const h=location.hash.slice(1);const t=T.find(x=>x.id===h);
